@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta de CEP</title>
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+    <div class="container">
+
+        <div class="grupoCep">
+
+        <h1>Consulta de CEP</h1>
+        <label>CEP</label>
+            <input type="text" id="cep" maxlength="8" placeholder="Ex: 01234567" required>
+            <button id="btnBuscar">Consultar</button>
+    
+        </div>
+        
+    <div class="grupocampos">
+        <label for="logradouro">Logradouro:</label>
+        <input type="text" id="logradouro" readonly>
+    </div>
+    <div class="grupocampos">
+        <label for="bairro">Bairro:</label>
+        <input type="text" id="bairro" readonly>
+    </div>
+
+    <div class="grupoLadoaLado">
+       
+
+    <div class="grupocampos">
+        <label for="cidade">Cidade:</label>
+        <input type="text" id="cidade" readonly>
+    </div>
+
+    <div class="grupocampos">
+        <label for="estado">Estado:</label>
+        <input type="text" id="estado" readonly>
+    </div>
+    </div>
+    <script src="./JS/script.js"></script>
+</body>
+</html>
